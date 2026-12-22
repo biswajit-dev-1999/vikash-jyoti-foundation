@@ -41,7 +41,7 @@ export default function TrusteesPage() {
           display: grid; gap: 1.5rem;
         }
         @media (min-width: 640px) { .trustees-grid-inner { padding: 0 1.5rem; grid-template-columns: repeat(2, 1fr); } }
-        @media (min-width: 1024px) { .trustees-grid-inner { padding: 0 2rem; grid-template-columns: repeat(4, 1fr); } }
+        @media (min-width: 1024px) { .trustees-grid-inner { padding: 0 2rem; grid-template-columns: repeat(2, 1fr); } }
 
         .governance-section { padding: 4rem 0; background: #f9fafb; }
         .governance-inner {
