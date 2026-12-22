@@ -1,14 +1,5 @@
 export const trustees = [
-  {
-    id: 1,
-    name: "Jitendra Kumar Biswal",
-    role: "Founder & Disability Advocate",
-    description:
-      "A passionate disability rights advocate with over a decade of field experience working with differently-abled communities in Odisha. He leads the foundation's flagship disability support programs.",
-    image: "/Jitendra-Kumar.jpeg",
-    initials: "JB",
-    color: "from-green-500 to-emerald-600",
-  },
+  
   {
     id: 2,
     name: "Bismaya Mahapatra",
@@ -29,16 +20,7 @@ export const trustees = [
     initials: "AR",
     color: "from-emerald-600 to-lime-600",
   },
-  {
-    id: 4,
-    name: "Sudeshna Satpathy",
-    role: "Development Professional",
-    description:
-      "With deep grassroots experience in development, Sudeshna champions community-led approaches to healthcare access, education, and women's rights.",
-    image: "/Sudeshna-Satpathy.jpeg",
-    initials: "SS",
-    color: "from-green-600 to-teal-600",
-  },
+  
 ];
 export const programs = [
   {
